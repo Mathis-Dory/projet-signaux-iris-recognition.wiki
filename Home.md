@@ -6,8 +6,13 @@
 
 ## Ressources
 
+### MatLab
 * https://www.researchgate.net/publication/280600440_Iris_Recognition_System_based_on_Canny_and_LoG_Edge_Detection_Methods
 * https://www.ijstr.org/final-print/nov2017/Locating-An-Iris-From-Image-Using-Canny-And-Hough-Transform.pdf
 * https://books.google.be/books?id=SI29AgAAQBAJ&pg=PA149&lpg=PA149&dq=iris+recon+matlab&source=bl&ots=Ae633czDjg&sig=ACfU3U3wu6AIhpf8zz56CKe0WL6yP-YAug&hl=fr&sa=X&ved=2ahUKEwjQucmpyrT0AhXP3KQKHS_OBOEQ6AF6BAgUEAM#v=onepage&q=iris%20recon%20matlab&f=false
 * https://www.youtube.com/watch?v=OZnH2pKp7V8
 * https://nl.mathworks.com/matlabcentral/fileexchange/26978-hough-transform-for-circles
+
+### Python
+
+*https://docs.opencv.org/4.x/da/d22/tutorial_py_canny.html
