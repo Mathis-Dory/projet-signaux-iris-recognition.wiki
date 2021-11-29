@@ -21,3 +21,4 @@
 * https://docs.opencv.org/3.4/d4/d70/tutorial_hough_circle.html
 * https://learnopencv.com/contour-detection-using-opencv-python-c/
 * https://gist.github.com/esmitt/61edc8ed6ccbc7a7e857074299449990
+* https://numpy.org/doc/stable/reference/generated/numpy.zeros.html
