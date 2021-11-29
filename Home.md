@@ -19,3 +19,4 @@
 * https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html
 * https://docs.opencv.org/3.4/d4/d73/tutorial_py_contours_begin.html
 * https://docs.opencv.org/3.4/d4/d70/tutorial_hough_circle.html
+* https://learnopencv.com/contour-detection-using-opencv-python-c/
