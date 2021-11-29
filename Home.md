@@ -22,3 +22,4 @@
 * https://learnopencv.com/contour-detection-using-opencv-python-c/
 * https://gist.github.com/esmitt/61edc8ed6ccbc7a7e857074299449990
 * https://numpy.org/doc/stable/reference/generated/numpy.zeros.html
+* https://stackoverflow.com/questions/61516526/how-to-use-opencv-to-crop-circular-image
