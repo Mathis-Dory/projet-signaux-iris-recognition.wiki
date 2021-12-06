@@ -24,3 +24,4 @@
 * https://numpy.org/doc/stable/reference/generated/numpy.zeros.html
 * https://stackoverflow.com/questions/61516526/how-to-use-opencv-to-crop-circular-image
 * https://stackoverflow.com/questions/36796025/how-do-you-use-akaze-in-open-cv-on-python
+* https://stackoverflow.com/questions/51675940/converting-an-image-from-cartesian-to-polar-limb-darkening
