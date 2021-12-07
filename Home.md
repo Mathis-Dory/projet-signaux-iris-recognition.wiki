@@ -25,3 +25,7 @@
 * https://stackoverflow.com/questions/61516526/how-to-use-opencv-to-crop-circular-image
 * https://stackoverflow.com/questions/36796025/how-do-you-use-akaze-in-open-cv-on-python
 * https://stackoverflow.com/questions/51675940/converting-an-image-from-cartesian-to-polar-limb-darkening
+* https://arxiv.org/pdf/1111.5135.pdf
+* http://blog.mirosval.sk/master-thesis/english/2014/02/01/iris-unwrap.html
+* https://stackoverflow.com/questions/23127769/linearpolar-logpolar-transformation-distoring-an-iris-in-opencv
+* https://stackoverflow.com/questions/70248713/finding-hamming-distance-between-2-threshold-image-with-python
