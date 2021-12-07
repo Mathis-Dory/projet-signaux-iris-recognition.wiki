@@ -29,3 +29,5 @@
 * http://blog.mirosval.sk/master-thesis/english/2014/02/01/iris-unwrap.html
 * https://stackoverflow.com/questions/23127769/linearpolar-logpolar-transformation-distoring-an-iris-in-opencv
 * https://stackoverflow.com/questions/70248713/finding-hamming-distance-between-2-threshold-image-with-python
+* https://docs.opencv.org/3.4/db/d70/tutorial_akaze_matching.html
+* https://github.com/David-Aires/Iris-Recognition
