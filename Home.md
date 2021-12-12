@@ -1,8 +1,3 @@
-# Rapport de projet
-
-## Description du projet
-
-## Objectif du projet
 
 ## Ressources
 
